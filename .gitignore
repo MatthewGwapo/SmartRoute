@@ -1,0 +1,8 @@
+# Computer junk/cache files
+__pycache__/
+*.pyc
+
+# Local data and trained models (Too big for GitHub)
+data/
+models/
+reports/
